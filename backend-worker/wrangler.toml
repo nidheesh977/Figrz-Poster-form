@@ -1,0 +1,17 @@
+name = "poster-calendar-backend"
+main = "src/index.js"
+compatibility_date = "2024-04-03"
+compatibility_flags = [ "nodejs_compat" ]
+
+[vars]
+MONGODB_DATABASE = "poster_calendar"
+NOTIFICATION_EMAIL = "info@figrzz.com"
+# MONGODB_URI should be set as a secret using:
+# npx wrangler secret put MONGODB_URI
+# RESEND_API_KEY (optional for email) should also be set as a secret:
+# npx wrangler secret put RESEND_API_KEY
+
+[[r2_buckets]]
+binding = "LOGOS_BUCKET"
+bucket_name = "figrz-poster-logos"
+preview_bucket_name = "figrz-poster-logos-preview"
